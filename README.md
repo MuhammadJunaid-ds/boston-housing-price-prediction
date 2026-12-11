@@ -41,7 +41,7 @@ Predicting residential property prices from neighborhood, structural, and enviro
 | `RAD` | Index of accessibility to radial highways |
 | `TAX` | Full-value property-tax rate per \$10,000 |
 | `PTRATIO` | Pupil-teacher ratio by town |
-| `B` | \(1000(B_k - 0.63)^2\) where \(B_k\) is the proportion of Black residents by town |
+| `B` | 1000(B<sub>k</sub> - 0.63)<sup>2</sup> where \(B_k\) is the proportion of Black residents by town |
 | `LSTAT` | Percentage of lower status of the population |
 | **`MEDV`** | **Target:** Median value of owner-occupied homes in `$1,000s` |
 
@@ -117,7 +117,7 @@ The Jupyter Notebook (`boston_housing_predictor.ipynb`) is structured into 8 cle
 ### Installation & Usage
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com https://github.com/MuhammadJunaid-ds/boston-housing-price-prediction
    cd boston-housing-price-prediction
    ```
 
